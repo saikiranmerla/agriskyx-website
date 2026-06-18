@@ -1,0 +1,6 @@
+{
+  "name": "AGRISKYX - Precision Agriculture Technology",
+  "description": "Professional enterprise technology platform for drone agriculture, field spraying solutions, and practical drone education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

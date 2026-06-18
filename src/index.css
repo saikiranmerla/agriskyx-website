@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  
+  --color-brand-black: #0c0d0d;
+  --color-brand-charcoal: #181a1a;
+  --color-brand-lightcharcoal: #252828;
+  --color-brand-green: #15803d; /* Natural structural forest agricultural green */
+  --color-brand-brightgreen: #22c55e;
+}
+
+/* Premium dark theme mirroring luxury enterprise sites */
+html {
+  scroll-behavior: smooth;
+  background-color: #0c0d0d;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0c0d0d;
+}
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #252828;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #15803d;
+}
+
+/* Soft cinematic gradient look */
+.hero-gradient-overlay {
+  background: linear-gradient(180deg, rgba(12, 13, 13, 0.4) 0%, rgba(12, 13, 13, 0.85) 80%, #0c0d0d 100%);
+}
+
+.luxury-card-glow:hover {
+  border-color: rgba(21, 128, 61, 0.4);
+  box-shadow: 0 10px 30px -15px rgba(21, 128, 61, 0.15);
+}
